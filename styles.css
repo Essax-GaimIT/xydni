@@ -1039,7 +1039,7 @@ a.btn {
 }
 
 
-/* Firebase palette gradient across the complete GaimIT wordmark */
+/* Plain white GaimIT wordmark */
 .hero-showcase .showcase-kicker{
   display:inline-block;
   font-family:"Google Sans Flex",sans-serif;
@@ -1048,9 +1048,7 @@ a.btn {
   font-weight:750;
   letter-spacing:-.025em;
   margin:0 0 12px;
-  color:transparent;
-  background:linear-gradient(100deg,#039BE5 0%,#F44336 25%,#FFA000 50%,#FFCA28 72%,#039BE5 100%);
-  background-clip:text;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
+  color:#fff;
+  background:none;
+  -webkit-text-fill-color:#fff;
 }

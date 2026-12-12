@@ -1058,3 +1058,26 @@ a.btn {
 .site-footer *{
   font-family:"Google Sans Flex",sans-serif!important;
 }
+
+
+/* Descriptive copy uses Google Sans Flex; display headings retain EB Garamond */
+.site-header + main p,
+.site-footer p,
+.site-footer a,
+.site-footer b,
+main p,
+main li,
+main label,
+main small,
+main blockquote,
+main figcaption,
+main .eyebrow,
+main .feature-kicker,
+main .arrow-link,
+main .news-more,
+main .community-words,
+main .reach-label,
+main .newsletter-form,
+main .newsletter-form *{
+  font-family:"Google Sans Flex","Google Sans",Arial,sans-serif!important;
+}

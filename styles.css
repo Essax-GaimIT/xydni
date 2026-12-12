@@ -1039,20 +1039,18 @@ a.btn {
 }
 
 
-/* Firebase palette wordmark for the GaimIT hero kicker */
+/* Firebase palette gradient across the complete GaimIT wordmark */
 .hero-showcase .showcase-kicker{
-  display:inline-flex;
-  align-items:baseline;
+  display:inline-block;
   font-family:"Google Sans Flex",sans-serif;
   font-size:clamp(15px,1.65vw,20px);
   line-height:1.15;
   font-weight:750;
   letter-spacing:-.025em;
   margin:0 0 12px;
+  color:transparent;
+  background:linear-gradient(100deg,#039BE5 0%,#F44336 25%,#FFA000 50%,#FFCA28 72%,#039BE5 100%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
 }
-.hero-showcase .showcase-kicker span:nth-child(1){color:#039BE5}
-.hero-showcase .showcase-kicker span:nth-child(2){color:#F44336}
-.hero-showcase .showcase-kicker span:nth-child(3){color:#FFA000}
-.hero-showcase .showcase-kicker span:nth-child(4){color:#FFCA28}
-.hero-showcase .showcase-kicker span:nth-child(5){color:#F44336}
-.hero-showcase .showcase-kicker span:nth-child(6){color:#039BE5}

@@ -1394,3 +1394,33 @@ main .newsletter-form *{
   .ecosystem-hub,.ecosystem-node{background:transparent;border-color:#31545c}
   .ecosystem-visit{background:#f5f5f5;color:#171717}
 }
+
+
+/* AI-first product artwork for the feature and news cards */
+.speed-art{background:radial-gradient(circle at 50% 50%,#fff8e8 0 12%,#ffe5b7 13% 14%,transparent 15%),radial-gradient(circle at 50% 50%,#fff1d8 0 30%,transparent 31%),linear-gradient(135deg,#fff4df,#ffe2b6)!important}
+.speed-core{background:linear-gradient(145deg,#ffb300,#ff6d00)!important;color:#fff!important;font-size:38px!important;box-shadow:0 12px 36px #ff910055!important}
+.speed-art>i{border-color:#ffb74d!important}
+.productive-art{background:radial-gradient(circle at 72% 28%,#d5edff,transparent 38%),linear-gradient(135deg,#e8f4ff,#d5e8ff)!important}
+.code-window{box-shadow:0 16px 36px #1565c022!important}
+.code-window>span:first-of-type{color:#1565c0!important}
+.code-window>span b{color:#7c4dff!important}
+.code-line i{background:#90caf9!important}
+.code-line i+i{background:#b39ddb!important}
+.flexible-art{background:radial-gradient(circle at 72% 25%,#e0f2f1,transparent 35%),linear-gradient(135deg,#e8f5e9,#d8f0e7)!important}
+.flex-window>b{background:linear-gradient(110deg,#b39ddb 0 34%,#90caf9 34% 68%,#80cbc4 68%)!important}
+.flex-phone{background:#80cbc4!important}
+.flex-spark{color:#7c4dff!important}
+.news-one .news-image{background:linear-gradient(135deg,#fff0d4,#ffd180)!important}
+.news-burst{color:#ff8f00!important}
+.news-two .news-image{background:linear-gradient(135deg,#e3f2fd,#bbdefb)!important}
+.news-shape{background:#64b5f6!important;box-shadow:0 0 0 20px #90caf9,0 0 0 42px #d5eaff!important}
+.news-three .news-image{background:linear-gradient(135deg,#e8eaf6,#c5cae9)!important}
+.news-grid-art{background-image:linear-gradient(90deg,#5c6bc020 1px,transparent 1px),linear-gradient(#5c6bc020 1px,transparent 1px)!important}
+@media(prefers-color-scheme:dark){
+ .speed-art{background:linear-gradient(135deg,#332719,#24201b)!important}
+ .productive-art{background:linear-gradient(135deg,#172b3d,#1b2638)!important}
+ .flexible-art{background:linear-gradient(135deg,#1d302b,#1c2927)!important}
+ .news-one .news-image{background:linear-gradient(135deg,#3b2b18,#4a3015)!important}
+ .news-two .news-image{background:linear-gradient(135deg,#172b3d,#1b3047)!important}
+ .news-three .news-image{background:linear-gradient(135deg,#24273d,#30334c)!important}
+}

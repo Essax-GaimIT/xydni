@@ -520,3 +520,40 @@ html,body,button,input,select,textarea,option,code,pre,kbd,samp,svg text{
 .site-header *{
   font-family:"Google Sans Flex","Google Sans",Arial,sans-serif!important;
 }
+
+
+/* Font roles: editorial display/body, Google Sans Flex in the top chrome,
+   and Google Sans Code wherever code is presented. */
+:root{
+  --font:"EB Garamond",Georgia,serif;
+  --mono:"Google Sans Code",ui-monospace,monospace;
+}
+html,body,button,input,select,textarea,option{
+  font-family:"EB Garamond",Georgia,serif;
+}
+.announcement,.announcement *,
+.site-header,.site-header *{
+  font-family:"Google Sans Flex","Google Sans",Arial,sans-serif!important;
+}
+code,pre,kbd,samp,
+.code-window,.code-window *,
+.code-line,.code-line *,
+.code-cursor,
+[class*="code-"],[data-code],
+.code-editor,.code-editor *,
+.code-block,.code-block *{
+  font-family:"Google Sans Code",ui-monospace,monospace!important;
+  font-variant-ligatures:normal;
+  font-feature-settings:"liga" 1,"calt" 1;
+  letter-spacing:normal;
+}
+/* Keep Garamond readable at every viewport and prevent clipped text. */
+body{font-size:17px;line-height:1.65}
+p,li,label,small{overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.12;text-wrap:balance;overflow-wrap:normal}
+button,input,select,textarea{line-height:1.35}
+@media(max-width:640px){
+  body{font-size:16px}
+  h1,h2,h3,h4{line-height:1.12}
+  .announcement{font-size:11px}
+}

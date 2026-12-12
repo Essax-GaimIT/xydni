@@ -1578,3 +1578,12 @@ button,a,input{touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){
   .menu-toggle span{transition:none}
 }
+
+/* Blue gradient for the GaimIT ecosystem wordmark */
+.ecosystem-copy h2 span{
+  background:linear-gradient(90deg,#073b8c 0%,#168bff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  color:transparent;
+}

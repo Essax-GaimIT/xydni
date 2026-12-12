@@ -642,3 +642,17 @@ button,input,select,textarea{line-height:1.35}
  .showcase-footer p{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){.showcase-panel{transition:none}}
+
+
+/* Keep every button label in Google Sans Flex */
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.button,
+.btn,
+a.button,
+a.btn {
+  font-family: "Google Sans Flex", sans-serif !important;
+}

@@ -1039,18 +1039,20 @@ a.btn {
 }
 
 
-/* Flutter-inspired spectrum wordmark for the GaimIT hero kicker */
+/* Firebase palette wordmark for the GaimIT hero kicker */
 .hero-showcase .showcase-kicker{
-  display:inline-block;
+  display:inline-flex;
+  align-items:baseline;
   font-family:"Google Sans Flex",sans-serif;
   font-size:clamp(15px,1.65vw,20px);
   line-height:1.15;
   font-weight:750;
   letter-spacing:-.025em;
-  color:transparent;
-  background:linear-gradient(105deg,#02569b 0%,#13b9fd 28%,#54c5f8 43%,#02569b 60%,#0553a4 78%,#39cefd 100%);
-  background-clip:text;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
   margin:0 0 12px;
 }
+.hero-showcase .showcase-kicker span:nth-child(1){color:#039BE5}
+.hero-showcase .showcase-kicker span:nth-child(2){color:#F44336}
+.hero-showcase .showcase-kicker span:nth-child(3){color:#FFA000}
+.hero-showcase .showcase-kicker span:nth-child(4){color:#FFCA28}
+.hero-showcase .showcase-kicker span:nth-child(5){color:#F44336}
+.hero-showcase .showcase-kicker span:nth-child(6){color:#039BE5}

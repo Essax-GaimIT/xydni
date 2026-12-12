@@ -1,164 +1,56 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Meet Xydni, a creative toolkit for building beautiful apps on every screen.">
-    <meta name="theme-color" content="#fffdf7">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,100..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
-    <title>Xydni — Build for every screen</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="wordmark" href="#" aria-label="Xydni home">
-        <svg class="xydni-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="flame-outer" d="M17.3 2.2c.2 5.2-2.4 7.7-5.3 11.2C9.4 16.4 7.5 19 8.3 22.3 9.2 26 12.2 29 16.6 29c6.3 0 10.1-5 8.6-10.7-.9-3.4-3.1-5.8-3.8-9.5-1.4 2-2.5 3.5-4.1 4.7 1.4-4.1 1-7.7 0-11.3Z"/><path class="flame-inner" d="M16.7 15.3c-.4 2.4-3.9 4.4-3.9 7.5 0 2.1 1.6 3.7 3.8 3.7 2.7 0 4.4-2.2 3.9-4.7-.4-2.1-2.5-4.1-3.8-6.5Z"/></svg>
-        <span>xydni</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
-        <span></span><span></span>
-      </button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#why-xydni">Why Xydni</a>
-        <a href="#showcase">Showcase</a>
-        <a href="#community">Community</a>
-        <a href="#resources">Resources</a>
-        <a class="nav-cta" href="#get-started">Get started <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> A spark for what’s next</p>
-          <h1>Make something<br><span>remarkable.</span></h1>
-          <p class="hero-intro">A creative toolkit for building beautiful experiences that feel right at home, wherever they run.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#get-started">Start building <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#why-xydni">Explore the toolkit <span aria-hidden="true">↓</span></a>
-          </div>
-          <p class="hero-note"><span class="sparkle" aria-hidden="true">✳</span> Free to build. Ready to scale.</p>
-        </div>
-
-        <div class="hero-art" aria-label="Preview of an app designed with Xydni">
-          <div class="art-glow"></div>
-          <div class="ambient-ring ring-one"></div>
-          <div class="ambient-ring ring-two"></div>
-          <div class="ambient-dot dot-one"></div>
-          <div class="ambient-dot dot-two"></div>
-          <div class="app-window">
-            <div class="window-bar"><span></span><span></span><span></span><i>morrow / studio</i></div>
-            <div class="app-layout">
-              <aside class="app-rail"><b class="rail-logo">m.</b><span class="rail-active">⌂</span><span>◷</span><span>▤</span><span>⚙</span></aside>
-              <div class="app-content">
-                <div class="app-topline"><span>MONDAY, MAY 12</span><b>⋯</b></div>
-                <div class="app-title">A little more<br><em>room to grow.</em></div>
-                <div class="app-subtitle">Your week, thoughtfully arranged.</div>
-                <div class="mini-chart">
-                  <div class="chart-label"><b>Focus time</b><span>+18% this week</span></div>
-                  <svg viewBox="0 0 310 90" role="img" aria-label="Rising weekly focus time chart">
-                    <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff9100" stop-opacity=".28"/><stop offset="1" stop-color="#ff9100" stop-opacity="0"/></linearGradient></defs>
-                    <path d="M0 70 C25 60 30 74 52 54 S87 64 105 42 S138 52 160 32 S190 49 213 25 S243 44 260 19 S290 34 310 7 V90 H0Z" fill="url(#chartFill)"/>
-                    <path d="M0 70 C25 60 30 74 52 54 S87 64 105 42 S138 52 160 32 S190 49 213 25 S243 44 260 19 S290 34 310 7" fill="none" stroke="#ff9100" stroke-width="3" stroke-linecap="round"/>
-                    <circle cx="260" cy="19" r="4" fill="#fff" stroke="#ff9100" stroke-width="3"/>
-                  </svg>
-                  <div class="chart-days"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span></div>
-                </div>
-                <div class="app-bottom"><span class="avatar">J</span><span>Looking good, Jamie</span><b>↗</b></div>
-              </div>
-            </div>
-          </div>
-          <div class="floating-card card-code"><span class="code-dot"></span><span>One codebase</span><b>✓</b></div>
-          <div class="floating-card card-device"><div class="phone-screen"><span></span><b></b><i></i><i></i></div><span>Made for mobile</span></div>
-          <div class="floating-card card-spark">✳</div>
-        </div>
-      </section>
-
-      <section class="trust-strip" aria-label="Supported platforms">
-        <p>One idea, ready for</p>
-        <div class="platforms"><span>◧ <b>Mobile</b></span><span>▣ <b>Web</b></span><span>▱ <b>Desktop</b></span><span>◉ <b>Embedded</b></span></div>
-      </section>
-
-      <section class="intro-section section-wrap" id="why-xydni">
-        <div class="section-heading">
-          <p class="eyebrow">A better way to build</p>
-          <h2>Big ideas deserve<br>fewer boundaries.</h2>
-        </div>
-        <div class="intro-copy">
-          <p>Bring your whole product to life from one expressive foundation. Xydni gives your team the freedom to move quickly—and the tools to make every detail feel considered.</p>
-          <a class="text-link" href="#resources">See what makes Xydni different <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
-
-      <section class="feature-grid section-wrap">
-        <article class="feature-card feature-lilac">
-          <div class="feature-icon icon-layers" aria-hidden="true"><span></span><span></span><span></span></div>
-          <p class="card-kicker">01 / One foundation</p>
-          <h3>Build once.<br>Go everywhere.</h3>
-          <p>Bring mobile, web, desktop, and connected devices together with a single, consistent workflow.</p>
-          <a href="#get-started" aria-label="Learn about building for every screen">↗</a>
-          <div class="screen-stack" aria-hidden="true"><div class="screen-back"></div><div class="screen-mid"></div><div class="screen-front"><i></i><i></i><i></i></div></div>
-        </article>
-        <article class="feature-card feature-peach">
-          <div class="feature-icon icon-cursor" aria-hidden="true">↖</div>
-          <p class="card-kicker">02 / Made to feel</p>
-          <h3>Make it<br>yours.</h3>
-          <p>Shape every pixel and interaction into something unmistakably your own.</p>
-          <a href="#get-started" aria-label="Learn about designing with Xydni">↗</a>
-          <div class="color-orbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        </article>
-        <article class="feature-card feature-mint">
-          <div class="feature-icon icon-lightning" aria-hidden="true">ϟ</div>
-          <p class="card-kicker">03 / Fast by nature</p>
-          <h3>Keep your<br>momentum.</h3>
-          <p>Get from first sketch to polished release with a toolkit that stays out of your way.</p>
-          <a href="#get-started" aria-label="Learn about the Xydni developer workflow">↗</a>
-          <div class="speed-lines" aria-hidden="true"><i></i><i></i><i></i><b>→</b></div>
-        </article>
-      </section>
-
-      <section class="showcase-section" id="showcase">
-        <div class="section-wrap showcase-inner">
-          <div>
-            <p class="eyebrow">Made with Xydni</p>
-            <h2>Good things<br>are already <span>happening.</span></h2>
-          </div>
-          <a class="text-link" href="#community">Meet the makers <span aria-hidden="true">→</span></a>
-          <div class="showcase-cards">
-            <article class="showcase-card showcase-one"><div class="showcase-art paper-art"><span>the<br><b>good</b><br>place</span><i>✳</i></div><div class="showcase-label"><span>GOODPLACE</span><b>Commerce, with a little more heart <i>↗</i></b></div></article>
-            <article class="showcase-card showcase-two"><div class="showcase-art music-art"><div class="music-disc"></div><div class="music-player"><span>NOW PLAYING</span><b>Slow mornings</b><i>◀ &nbsp; ▮▮ &nbsp; ▶</i></div></div><div class="showcase-label"><span>FIELD NOTES</span><b>A calmer kind of listening <i>↗</i></b></div></article>
-            <article class="showcase-card showcase-three"><div class="showcase-art travel-art"><span class="travel-sun"></span><b>take<br>the<br><em>long way.</em></b><i>↗</i></div><div class="showcase-label"><span>WAYFARER</span><b>Find a new point of view <i>↗</i></b></div></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="community section-wrap" id="community">
-        <div class="community-mark" aria-hidden="true">✳</div>
-        <div><p class="eyebrow">Better, together</p><h2>Find your people.<br>Make your next thing.</h2></div>
-        <p class="community-copy">Great work rarely happens alone. Swap ideas, learn from people building in the open, and find inspiration for what comes next.</p>
-        <a class="button button-outline" href="#resources">Meet the community <span aria-hidden="true">→</span></a>
-      </section>
-
-      <section class="get-started" id="get-started">
-        <div class="get-started-shape shape-a"></div><div class="get-started-shape shape-b"></div>
-        <div class="get-started-content">
-          <p class="eyebrow">Your next idea starts here</p>
-          <h2>Ready when<br><em>you are.</em></h2>
-          <p>Make room for something remarkable.</p>
-          <a class="button button-light" href="#why-xydni">Get started with Xydni <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer" id="resources">
-      <a class="wordmark footer-wordmark" href="#" aria-label="Xydni home"><svg class="xydni-mark" viewBox="0 0 32 32" aria-hidden="true"><path class="flame-outer" d="M17.3 2.2c.2 5.2-2.4 7.7-5.3 11.2C9.4 16.4 7.5 19 8.3 22.3 9.2 26 12.2 29 16.6 29c6.3 0 10.1-5 8.6-10.7-.9-3.4-3.1-5.8-3.8-9.5-1.4 2-2.5 3.5-4.1 4.7 1.4-4.1 1-7.7 0-11.3Z"/><path class="flame-inner" d="M16.7 15.3c-.4 2.4-3.9 4.4-3.9 7.5 0 2.1 1.6 3.7 3.8 3.7 2.7 0 4.4-2.2 3.9-4.7-.4-2.1-2.5-4.1-3.8-6.5Z"/></svg><span>xydni</span></a>
-      <p>Make good things for every screen.</p>
-      <div class="footer-links"><a href="#why-xydni">Toolkit</a><a href="#showcase">Showcase</a><a href="#community">Community</a><a href="#get-started">Get started</a></div>
-      <small>© 2026 Xydni. Built for the curious.</small>
-    </footer>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Xydni — build beautiful experiences for every screen."><meta name="theme-color" content="#fff">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400;6..144,500;6..144,600;6..144,700;6..144,800&family=Google+Sans+Code:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+<title>Xydni — Build for any screen</title>
+</head>
+<body>
+<div class="announcement"><span class="announce-dot"></span><span>Meet the new Xydni toolkit — built for what’s next.</span><a href="#get-started">Explore what’s new <b>→</b></a><button class="announce-close" aria-label="Dismiss announcement">×</button></div>
+<header class="site-header">
+<a class="brand" href="#" aria-label="Xydni home"><span class="brand-symbol"><i></i><i></i><i></i></span><span>xydni</span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+<nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+<a href="#why-xydni">Why Xydni</a><a href="#platforms">Platforms</a><a href="#ecosystem">Ecosystem</a><a href="#news">News</a>
+<a class="nav-cta" href="#get-started">Get started <span>↗</span></a>
+</nav></header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<p class="eyebrow"><span class="eyebrow-line"></span> One toolkit. Every possibility.</p>
+<h1>Build for<br><span>any screen.</span></h1>
+<p class="hero-lead">Xydni transforms the development process. Build, test, and ship beautiful experiences for mobile, web, desktop, and embedded devices — all from one expressive foundation.</p>
+<div class="hero-actions"><a class="button button-primary" href="#get-started">Get started <span>→</span></a><a class="button button-quiet" href="#why-xydni">Explore Xydni <span>↓</span></a></div>
+<div class="hero-proof"><span class="proof-mark">✳</span><span>Open tools. Endless ways to create.</span></div>
+</div>
+<div class="hero-visual" aria-label="Illustration of one experience across devices">
+<div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div><div class="visual-glow"></div>
+<div class="device device-desktop"><div class="desktop-top"><span></span><span></span><span></span><b>xydni studio</b></div><div class="desktop-ui"><aside><i class="side-logo">x.</i><i class="side-active"></i><i></i><i></i><i></i></aside><div class="desktop-main"><div class="ui-overline">YOUR WORKSPACE <b>•••</b></div><div class="ui-title">Ideas into<br><em>experiences.</em></div><div class="ui-copy"></div><div class="ui-cards"><i></i><i></i><i></i></div><div class="ui-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div></div>
+<div class="device device-tablet"><div class="tablet-top"><i></i><b>Good things take shape.</b><span>•••</span></div><div class="tablet-art"><span class="art-sun"></span><b>Make<br>room for<br><em>more.</em></b><i class="art-orb"></i></div><div class="tablet-foot"><span></span><span></span><span></span></div></div>
+<div class="device device-phone"><div class="phone-notch"></div><div class="phone-content"><span class="phone-label">MONDAY, 9:41</span><b>Today is<br>a good day.</b><i></i><i></i><div class="phone-tile"></div><div class="phone-nav"><span></span><span></span><span></span></div></div></div>
+<div class="float-chip chip-code"><span class="chip-check">✓</span> One codebase</div><div class="float-chip chip-fast">✳ &nbsp; Made to move</div><span class="visual-star star-a">✳</span><span class="visual-star star-b">✦</span>
+</div>
+</section>
+<section class="platform-strip" id="platforms"><p>One foundation. Every destination.</p><div class="platform-list"><span><i>▣</i> Mobile</span><span><i>▤</i> Web</span><span><i>▱</i> Desktop</span><span><i>◉</i> Embedded</span></div></section>
+<section class="intro section-wrap" id="why-xydni"><div><p class="eyebrow">The Xydni difference</p><h2>More than a toolkit.<br><span>A better way forward.</span></h2></div><div class="intro-copy"><p>From the first spark of an idea to the moment it reaches the world, Xydni gives you the tools to make every step feel effortless. Build without boundaries and bring your boldest ideas to life.</p><a class="arrow-link" href="#features">Discover the toolkit <b>→</b></a></div></section>
+<section class="feature-section section-wrap" id="features">
+<article class="feature-card feature-fast"><div class="feature-art speed-art"><span class="speed-core">ϟ</span><i></i><i></i><i></i></div><p class="feature-kicker"><span>01</span> PERFORMANCE</p><h3>Fast</h3><p>Experiences that feel immediate. A streamlined foundation helps your work run smoothly wherever people use it.</p><a href="#get-started" aria-label="Explore performance">Explore <b>↗</b></a></article>
+<article class="feature-card feature-productive"><div class="feature-art productive-art"><div class="code-window"><div><i></i><i></i><i></i></div><span><b>build</b>BeautifulThings()</span><span class="code-line"><i></i><i></i></span><span class="code-line short"><i></i><i></i></span><span class="code-line"><i></i><i></i></span><span class="code-cursor"></span></div><span class="reload">↻</span></div><p class="feature-kicker"><span>02</span> PRODUCTIVITY</p><h3>Productive</h3><p>Keep your creative momentum. A thoughtful workflow helps you build, preview, and refine without losing your flow.</p><a href="#get-started" aria-label="Explore productivity">Explore <b>↗</b></a></article>
+<article class="feature-card feature-flexible"><div class="feature-art flexible-art"><div class="flex-window"><i></i><i></i><i></i><b></b></div><div class="flex-phone"><i></i><b></b><b></b></div><span class="flex-spark">✳</span></div><p class="feature-kicker"><span>03</span> FLEXIBILITY</p><h3>Flexible</h3><p>Make every detail yours. Create adaptive interfaces and shape the experience down to the last pixel.</p><a href="#get-started" aria-label="Explore flexibility">Explore <b>↗</b></a></article>
+</section>
+<section class="reach-section"><div class="section-wrap reach-inner"><div class="reach-copy"><p class="eyebrow">Development, without limits</p><h2>Reach users<br>on <span>every screen.</span></h2><p>Take one idea to more places. Design and deliver experiences that adapt beautifully to the devices people use every day.</p><a class="arrow-link" href="#platforms">Explore supported platforms <b>→</b></a></div><div class="reach-art"><div class="reach-backdrop"></div><div class="reach-window"><div class="reach-window-bar"><i></i><i></i><i></i></div><div class="reach-window-body"><span>YOUR NEXT BIG IDEA</span><b>Made to<br>move with you.</b><i></i><i></i></div></div><div class="reach-mobile"><div class="reach-mobile-top"></div><b>All the<br>good stuff.</b><i></i><i></i><span></span></div><div class="reach-label">One idea, everywhere <b>✳</b></div></div></div></section>
+<section class="workflow section-wrap"><div class="workflow-heading"><p class="eyebrow">Developer experience</p><h2>Transform your<br><span>workflow.</span></h2><p>Everything you need to go from first experiment to a confident release — with less friction along the way.</p></div><div class="workflow-points"><article><span class="point-icon point-orange">⌘</span><div><h3>Tools that work with you</h3><p>A connected set of tools makes it easier to build, test, and improve your work.</p></div><b>↗</b></article><article><span class="point-icon point-blue">⌁</span><div><h3>Test with confidence</h3><p>Catch issues early and create experiences that feel dependable on every device.</p></div><b>↗</b></article><article><span class="point-icon point-green">↻</span><div><h3>Keep your momentum</h3><p>Shorten the distance between a change in your code and seeing it come to life.</p></div><b>↗</b></article></div></section>
+<section class="ecosystem-section" id="ecosystem"><div class="section-wrap ecosystem-inner"><div class="ecosystem-copy"><p class="eyebrow">Xydni and your stack</p><h2>Everything works<br><span>better together.</span></h2><p>Connect to the tools and services that power your product. Bring your workflow together and build experiences that are ready for the real world.</p><a class="button button-primary" href="#get-started">Explore the ecosystem <span>→</span></a></div><div class="ecosystem-art"><div class="eco-ring ring-1"></div><div class="eco-ring ring-2"></div><div class="eco-center"><span class="brand-symbol"><i></i><i></i><i></i></span><b>xydni</b></div><div class="eco-node node-firebase"><span>✦</span><b>Firebase</b></div><div class="eco-node node-cloud"><span>☁</span><b>Cloud</b></div><div class="eco-node node-code"><span>{ }</span><b>Tooling</b></div><div class="eco-node node-data"><span>◈</span><b>Data</b></div></div></div></section>
+<section class="story-section section-wrap"><div class="story-visual"><div class="story-sun"></div><div class="story-orbit"></div><div class="story-phone"><div></div><b>Pay simply.<br><em>Live freely.</em></b><span>•••</span></div><div class="story-sticker">A little<br>everyday<br><b>magic.</b></div></div><div class="story-copy"><p class="eyebrow">Stories from the community</p><h2>Big ideas.<br><span>Real impact.</span></h2><p>See how teams turn ambitious ideas into useful, delightful experiences. The next story we share could be yours.</p><a class="arrow-link" href="#community">Read the story <b>→</b></a></div></section>
+<section class="community-section" id="community"><div class="section-wrap community-inner"><div><p class="eyebrow">A global, open community</p><h2>Supported by makers.<br><span>Open to everyone.</span></h2></div><p>Learn in the open, share what you discover, and help shape the tools that make the next generation of digital experiences possible.</p><a class="button button-outline" href="#get-started">Join the community <span>→</span></a><div class="community-words"><span>LEARN</span><i>✳</i><span>BUILD</span><i>✳</i><span>SHARE</span><i>✳</i><span>REPEAT</span></div></div></section>
+<section class="language-section section-wrap"><div class="language-art"><div class="dart-orbit"></div><div class="dart-logo">D</div><span class="dart-tag">POWERED BY IDEAS</span></div><div class="language-copy"><p class="eyebrow">A language for building</p><h2>Powerful ideas.<br><span>Expressive code.</span></h2><p>Build with a modern, approachable language designed to help you create fast, polished apps across platforms.</p><a class="arrow-link" href="#get-started">Explore the developer tools <b>→</b></a></div></section>
+<section class="news-section" id="news"><div class="section-wrap"><div class="news-heading"><div><p class="eyebrow">From the Xydni team</p><h2>Fresh from<br><span>the workshop.</span></h2></div><a class="arrow-link" href="#get-started">All updates <b>→</b></a></div><div class="news-grid"><a class="news-card news-one" href="#get-started"><div class="news-image"><span class="news-burst">✳</span><b>New<br>perspectives.</b></div><p>PRODUCT <span>· 5 MIN READ</span></p><h3>A fresh foundation for your next big idea</h3><span class="news-more">Read more ↗</span></a><a class="news-card news-two" href="#get-started"><div class="news-image"><span class="news-shape"></span><b>Make<br>it happen.</b></div><p>COMMUNITY <span>· 4 MIN READ</span></p><h3>Meet the makers shaping what comes next</h3><span class="news-more">Read more ↗</span></a><a class="news-card news-three" href="#get-started"><div class="news-image"><span class="news-grid-art"></span><b>Better<br>together.</b></div><p>ENGINEERING <span>· 6 MIN READ</span></p><h3>Small details, more delightful experiences</h3><span class="news-more">Read more ↗</span></a></div></div></section>
+<section class="newsletter"><div class="section-wrap newsletter-inner"><div><p class="eyebrow">Stay in the loop</p><h2>A little inspiration,<br><span>delivered.</span></h2><p>Get product news, ideas, and stories from the people building with Xydni.</p></div><form class="newsletter-form"><label for="email">Your email address</label><div><input id="email" type="email" placeholder="you@example.com" required><button type="submit">Sign me up <span>→</span></button></div><small class="form-message" aria-live="polite">By subscribing, you agree to receive occasional updates from Xydni.</small></form></div></section>
+<section class="get-started" id="get-started"><div class="get-shape get-shape-a"></div><div class="get-shape get-shape-b"></div><div class="get-content"><p class="eyebrow">Your next idea starts here</p><h2>Ready to build<br><em>what’s next?</em></h2><p>Make something remarkable. Start with Xydni.</p><a class="button button-light" href="#why-xydni">Get started <span>→</span></a></div></section>
+</main>
+<footer class="site-footer"><div class="footer-top"><a class="brand" href="#"><span class="brand-symbol"><i></i><i></i><i></i></span><span>xydni</span></a><p>Build beautiful things for every screen.</p><a class="back-top" href="#">Back to top ↑</a></div><div class="footer-columns"><div><b>Discover</b><a href="#why-xydni">Why Xydni</a><a href="#platforms">Platforms</a><a href="#ecosystem">Ecosystem</a></div><div><b>Explore</b><a href="#features">Features</a><a href="#community">Community</a><a href="#news">News</a></div><div><b>Resources</b><a href="#get-started">Get started</a><a href="#get-started">Documentation</a><a href="#get-started">Developer tools</a></div><div><b>Connect</b><a href="#community">Community hub</a><a href="#news">Updates</a><a href="https://github.com/Essax-GaimIT/xydni">GitHub ↗</a></div></div><div class="footer-bottom"><span>© 2026 Xydni. Made for the curious.</span><span>Built with care <b>✳</b></span><span><a href="#get-started">Privacy</a> &nbsp;·&nbsp; <a href="#get-started">Terms</a></span></div></footer>
+</body></html>

@@ -503,3 +503,20 @@ html,body,button,input,select,textarea,option,code,pre,kbd,samp,svg text{font-fa
 :root{--font:"Google Sans Flex",Arial,sans-serif;--mono:"Google Sans Flex",Arial,sans-serif}
 html,body,button,input,select,textarea,option,code,pre,kbd,samp,svg text{font-family:"Google Sans Flex",Arial,sans-serif!important}
 *{font-family:inherit}
+
+
+/* Typography direction: EB Garamond site-wide, Google Sans Flex for the top bar */
+:root{
+  --font:"EB Garamond",Georgia,serif;
+  --mono:"EB Garamond",Georgia,serif;
+}
+html,body,button,input,select,textarea,option,code,pre,kbd,samp,svg text{
+  font-family:"EB Garamond",Georgia,serif!important;
+}
+*{font-family:inherit}
+.announcement,
+.announcement *,
+.site-header,
+.site-header *{
+  font-family:"Google Sans Flex","Google Sans",Arial,sans-serif!important;
+}

@@ -1424,3 +1424,22 @@ main .newsletter-form *{
  .news-two .news-image{background:linear-gradient(135deg,#172b3d,#1b3047)!important}
  .news-three .news-image{background:linear-gradient(135deg,#24273d,#30334c)!important}
 }
+
+
+/* Use the supplied repository artwork in the Code with AI feature card */
+.feature-productive .productive-art{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  overflow:hidden;
+  background:transparent!important;
+}
+.feature-productive .productive-art img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  border-radius:inherit;
+}

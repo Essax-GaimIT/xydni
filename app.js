@@ -3,33 +3,6 @@ const navigation = document.querySelector("#primary-nav");
 const announcement = document.querySelector(".announcement");
 const closeAnnouncement = document.querySelector(".announce-close");
 const newsletterForm = document.querySelector(".newsletter-form");
-const themeButton = document.querySelector(".theme-toggle");
-const root = document.documentElement;
-
-const savedTheme = (() => {
-  try { return localStorage.getItem("xydni-theme"); } catch { return null; }
-})();
-if (savedTheme === "light" || savedTheme === "dark") root.dataset.theme = savedTheme;
-function updateThemeControl() {
-  const dark = root.dataset.theme === "dark" ||
-    (!root.dataset.theme && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  if (!themeButton) return;
-  themeButton.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
-  themeButton.querySelector(".theme-icon").textContent = dark ? "☼" : "◐";
-  themeButton.title = dark ? "Switch to light theme" : "Switch to dark theme";
-}
-themeButton?.addEventListener("click", () => {
-  const currentlyDark = root.dataset.theme === "dark" ||
-    (!root.dataset.theme && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  root.dataset.theme = currentlyDark ? "light" : "dark";
-  try { localStorage.setItem("xydni-theme", root.dataset.theme); } catch {}
-  updateThemeControl();
-});
-window.matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => {
-  if (!root.dataset.theme) updateThemeControl();
-});
-updateThemeControl();
-
 if (menuButton && navigation) {
   menuButton.addEventListener("click", () => {
     const expanded = menuButton.getAttribute("aria-expanded") === "true";

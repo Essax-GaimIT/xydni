@@ -24,7 +24,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
 
-/* ── Flutter-inspired layout refinement (Xydni / Firebase palette) ── */
+/* ── Xydni brand palette and layout refinements ── */
 :root{
   --ink:#202124;
   --muted:#5f6368;

@@ -1620,3 +1620,7 @@ button,a,input{touch-action:manipulation}
 @media(max-width:540px){
   .hero-showcase .showcase-xydni img{width:36px;height:36px}
 }
+
+
+/* Give the Why Xydni introduction a softly rounded panel treatment. */
+.intro.section-wrap{border-radius:32px;background:var(--soft);overflow:hidden}

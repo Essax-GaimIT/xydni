@@ -1621,3 +1621,7 @@ button,a,input{touch-action:manipulation}
   .hero-showcase .showcase-xydni img{width:36px;height:36px}
 }
 
+
+
+/* Keep the Xydni wordmark in the closing CTA set in Google Sans Flex. */
+.get-started-wordmark{font-family:'Google Sans Flex',sans-serif;font-style:normal;font-weight:600;letter-spacing:-.04em}

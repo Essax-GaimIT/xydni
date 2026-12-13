@@ -1625,3 +1625,40 @@ button,a,input{touch-action:manipulation}
 
 /* Keep the Xydni wordmark in the closing CTA set in Google Sans Flex. */
 .get-started-wordmark{font-family:'Google Sans Flex',sans-serif;font-style:normal;font-weight:600;letter-spacing:-.04em}
+
+
+/* Alternate the Xydni wordmark and mark every five seconds. */
+.hero-showcase .showcase-xydni{
+  display:grid;
+  place-items:center;
+  min-height:48px;
+  gap:0;
+}
+.hero-showcase .showcase-xydni img,
+.hero-showcase .showcase-xydni span{
+  grid-area:1 / 1;
+}
+.hero-showcase .showcase-xydni img{
+  opacity:0;
+  animation:xydni-mark-cycle 10s ease-in-out infinite;
+}
+.hero-showcase .showcase-xydni span{
+  font-size:11px;
+  animation:xydni-text-cycle 10s ease-in-out infinite;
+}
+@keyframes xydni-text-cycle{
+  0%,44%{opacity:1}
+  50%,94%{opacity:0}
+  100%{opacity:1}
+}
+@keyframes xydni-mark-cycle{
+  0%,44%{opacity:0}
+  50%,94%{opacity:1}
+  100%{opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-showcase .showcase-xydni img,
+  .hero-showcase .showcase-xydni span{animation:none}
+  .hero-showcase .showcase-xydni img{display:none}
+  .hero-showcase .showcase-xydni span{opacity:1}
+}

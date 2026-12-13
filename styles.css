@@ -1662,3 +1662,35 @@ button,a,input{touch-action:manipulation}
   .hero-showcase .showcase-xydni img{display:none}
   .hero-showcase .showcase-xydni span{opacity:1}
 }
+
+
+/* Alternate the closing CTA wordmark and Xydni mark on the same five-second cycle. */
+.get-started-wordmark{
+  display:inline-grid;
+  place-items:center;
+  min-width:1.65em;
+  min-height:1em;
+  vertical-align:baseline;
+  font-size:.82em;
+  line-height:1;
+  white-space:nowrap;
+}
+.get-started-wordmark .wordmark-text,
+.get-started-wordmark img{grid-area:1 / 1}
+.get-started-wordmark .wordmark-text{
+  animation:xydni-text-cycle 10s ease-in-out infinite;
+}
+.get-started-wordmark img{
+  display:block;
+  width:.88em;
+  height:.88em;
+  object-fit:contain;
+  opacity:0;
+  animation:xydni-mark-cycle 10s ease-in-out infinite;
+}
+@media(prefers-reduced-motion:reduce){
+  .get-started-wordmark .wordmark-text,
+  .get-started-wordmark img{animation:none}
+  .get-started-wordmark img{display:none}
+  .get-started-wordmark .wordmark-text{opacity:1}
+}

@@ -1587,3 +1587,36 @@ button,a,input{touch-action:manipulation}
   -webkit-text-fill-color:transparent;
   color:transparent;
 }
+
+/* Header uses the GaimIT identity; hero signature returns to Xydni */
+.site-header .brand-mark{
+  width:32px;
+  height:32px;
+}
+.site-header .brand{
+  gap:9px;
+  font-family:"Google Sans Flex",sans-serif;
+  font-weight:700;
+  letter-spacing:-.045em;
+}
+.hero-showcase .showcase-xydni{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:3px;
+  margin:0 0 14px;
+  color:#202124;
+  -webkit-text-fill-color:initial;
+  font:600 13px/1.1 "Google Sans Flex",sans-serif;
+  letter-spacing:-.035em;
+}
+.hero-showcase .showcase-xydni img{
+  display:block;
+  width:42px;
+  height:42px;
+  object-fit:contain;
+}
+@media(max-width:540px){
+  .hero-showcase .showcase-xydni img{width:36px;height:36px}
+}
